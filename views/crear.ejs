@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title><%= title %></title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+</head>
+<body class="container">
+  <h3 class="center-align"><%= title %></h3>
+  <form action="/crear" method="POST">
+    <div class="input-field">
+      <input id="titulo" type="text" name="titulo" required>
+      <label for="titulo">Título</label>
+    </div>
+    <div class="input-field">
+      <input id="director" type="text" name="director" required>
+      <label for="director">Director</label>
+    </div>
+    <div class="input-field">
+      <input id="anio" type="number" name="anio" required>
+      <label for="anio">Año de Lanzamiento</label>
+    </div>
+    <div class="input-field">
+      <input id="genero" type="text" name="genero" required>
+      <label for="genero">Género</label>
+    </div>
+    <div class="input-field">
+      <textarea id="sinopsis" class="materialize-textarea" name="sinopsis" required></textarea>
+      <label for="sinopsis">Sinopsis</label>
+    </div>
+    <button type="submit" class="waves-effect waves-light btn">Guardar</button>
+    <a href="/movies" class="waves-effect waves-light btn grey">Ver Lista</a>
+  </form>
+</body>
+</html>

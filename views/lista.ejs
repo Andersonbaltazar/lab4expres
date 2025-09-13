@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title><%= title %></title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+</head>
+<body class="container">
+  <h3 class="center-align"><%= title %></h3>
+  <a href="/crear" class="waves-effect waves-light btn">Agregar Película</a>
+  <% if (movies.length === 0) { %>
+    <p>No hay películas aún.</p>
+  <% } else { %>
+    <table class="striped">
+      <thead>
+        <tr>
+          <th>Título</th>
+          <th>Director</th>
+          <th>Año</th>
+          <th>Género</th>
+          <th>Sinopsis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% movies.forEach(movie => { %>
+          <tr>
+            <td><%= movie.titulo %></td>
+            <td><%= movie.director %></td>
+            <td><%= movie.anio %></td>
+            <td><%= movie.genero %></td>
+            <td><%= movie.sinopsis %></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  <% } %>
+</body>
+</html>
